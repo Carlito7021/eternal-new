@@ -1,4 +1,3 @@
-```javascript
 const SESSION_COOKIE = "eternal_session";
 const STATE_COOKIE = "eternal_oauth_state";
 const SESSION_TTL = 60 * 60 * 24 * 30;
