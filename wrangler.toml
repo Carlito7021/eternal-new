@@ -5,3 +5,7 @@ compatibility_date = "2026-12-22"
 [assets]
 directory = "."
 binding = "ASSETS"
+
+[[kv_namespaces]]
+binding = "SESSIONS"
+id = "d31a6905c7ff4d2698f2a0fdeb4a56dd"
