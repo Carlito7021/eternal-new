@@ -44,6 +44,11 @@ body {
 /* ========================================
    TOP NAVIGATION
 ======================================== */
+.eternal-logo {
+    width: 90px;
+    height: 90px;
+    object-fit: contain;
+}
 
 .topbar {
     width: 100%;
