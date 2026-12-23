@@ -1,0 +1,1149 @@
+/* ========================================
+   PROJECT ETERNAL
+======================================== */
+
+:root {
+    --green: #9acb9d;
+    --green-bright: #35d64b;
+    --nav: #17191c;
+    --muted: #aeb3b8;
+    --text: #ffffff;
+    --panel: rgba(14, 18, 20, 0.91);
+}
+
+
+/* ========================================
+   RESET
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    min-height: 100%;
+    font-family: "Inter", Arial, Helvetica, sans-serif;
+    background: #111;
+    color: var(--text);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+
+/* ========================================
+   TOP NAVIGATION
+======================================== */
+
+.topbar {
+    width: 100%;
+    height: 49px;
+    padding: 0 17px;
+
+    display: flex;
+    align-items: center;
+    gap: 26px;
+
+    position: relative;
+    z-index: 10;
+
+    background: rgba(20, 22, 25, 0.97);
+    border-bottom: 1px solid #34383c;
+}
+
+
+/* LOGO */
+
+.brand {
+    width: 32px;
+    height: 36px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex: none;
+}
+
+.brand img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+
+/* NAVIGATION LINKS */
+
+.main-nav {
+    height: 100%;
+
+    display: flex;
+    align-items: stretch;
+    gap: 24px;
+
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+
+.main-nav::-webkit-scrollbar {
+    display: none;
+}
+
+.main-nav a {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+
+    color: #92979c;
+    text-decoration: none;
+
+    font-family: "Inter", sans-serif;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.25px;
+
+    white-space: nowrap;
+
+    transition: color 0.2s ease;
+}
+
+.main-nav a::after {
+    content: "";
+
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    height: 3px;
+
+    background: var(--green);
+
+    transform: scaleX(0);
+    transform-origin: left;
+
+    transition: transform 0.2s ease;
+}
+
+.main-nav a:hover {
+    color: #fff;
+}
+
+.main-nav a:hover::after {
+    transform: scaleX(1);
+}
+
+
+/* ========================================
+   DISCORD ACCOUNT
+======================================== */
+
+.account {
+    margin-left: auto;
+
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+
+    min-width: 0;
+    flex-shrink: 0;
+
+    color: #b9bec2;
+    font-size: 10px;
+    white-space: nowrap;
+}
+
+.discord-login {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+
+    padding: 10px 15px;
+
+    background: #5865f2;
+    color: #fff;
+
+    text-decoration: none;
+
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+
+    border-radius: 4px;
+
+    transition:
+        background 0.2s ease,
+        transform 0.2s ease;
+}
+
+.discord-login i {
+    font-size: 15px;
+}
+
+.discord-login:hover {
+    background: #4752c4;
+    transform: translateY(-1px);
+}
+
+
+/* LOGGED IN PROFILE */
+
+.discord-profile {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    min-width: 0;
+
+    color: #fff;
+    text-decoration: none;
+}
+
+.account-avatar {
+    width: 28px;
+    height: 28px;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    background: #30343b;
+
+    flex: none;
+}
+
+.account-name {
+    max-width: 145px;
+
+    overflow: hidden;
+    text-overflow: ellipsis;
+
+    color: #e5e7eb;
+
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.discord-logout {
+    padding: 7px 9px;
+
+    border: 1px solid #454b55;
+    border-radius: 4px;
+
+    background: transparent;
+    color: #b9bec2;
+
+    font-size: 10px;
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        color 0.2s ease;
+}
+
+.discord-logout:hover {
+    background: #30343b;
+    color: #fff;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+.nav-leftb {    
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+/* USERNAME */
+.username {
+    color: #c9c9c9;
+    text-decoration: none;
+
+    font-size: 11px;
+    font-weight: 500;
+
+    padding: 0 28px;
+}
+
+.username span {
+    font-size: 13px;
+}
+
+/* DOWNLOAD NAV */
+.nav-download {
+    height: 42px;
+    width: 95px;
+
+    background: #b700ff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #171717;
+    text-decoration: none;
+
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+
+    transition: 0.2s;
+}
+
+.nav-download:hover {
+    background: #b947ff;
+}
+
+
+/* ========================================
+   HERO / BACKGROUND
+======================================== */
+
+.hero {
+    min-height: calc(100vh - 93px);
+    width: 100%;
+
+    position: relative;
+    isolation: isolate;
+
+    display: flex;
+    align-items: center;
+
+    overflow: hidden;
+
+    background: #15191b;
+}
+
+
+/* BACKGROUND SLIDESHOW */
+
+.background-slideshow {
+    position: absolute;
+    inset: 0;
+
+    z-index: -2;
+
+    overflow: hidden;
+    pointer-events: none;
+}
+
+.background-slide {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+
+    opacity: 0;
+
+    transform: none;
+
+    transition: opacity 1.2s ease-in-out;
+
+    will-change: opacity;
+}
+
+.background-slide.is-active {
+    opacity: 1;
+}
+
+
+/* DARK OVERLAY */
+
+.hero::before {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    z-index: -1;
+
+    background: linear-gradient(
+        90deg,
+        rgba(8, 13, 17, 0.91) 0%,
+        rgba(8, 13, 17, 0.78) 31%,
+        rgba(8, 13, 17, 0.18) 58%,
+        rgba(8, 13, 17, 0) 100%
+    );
+}
+
+.hero::after {
+    content: "";
+
+    position: absolute;
+    inset: 0;
+
+    z-index: -1;
+
+    pointer-events: none;
+
+    background: linear-gradient(
+        0deg,
+        rgba(0, 0, 0, 0.26),
+        transparent 28%
+    );
+}
+
+
+/* ========================================
+   MAIN CONTENT
+======================================== */
+
+.content {
+    position: relative;
+    z-index: 1;
+
+    width: min(430px, 90vw);
+
+    margin-left: 5%;
+    padding: 38px 0 45px;
+
+    animation: content-enter 0.75s ease both;
+}
+
+@keyframes content-enter {
+    from {
+        opacity: 0;
+        transform: translateX(-16px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+
+/* MAIN TITLE */
+
+.content h1 {
+    margin: 0 0 19px;
+
+    color: #fff;
+
+    font-family: sans-serif;
+    font-size: clamp(30px, 5vw, 43px);
+    font-weight: 15;
+
+    letter-spacing: 0px;
+    line-height: 1.1;
+}
+
+
+/* DESCRIPTION */
+
+.description {
+    margin: 0 0 22px;
+
+    color: #d0d2d3;
+
+    font-family: "Roboto", sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.58;
+
+    text-shadow: 0 1px 2px #000;
+}
+
+
+/* ========================================
+   SERVER STATUS
+======================================== */
+
+.status {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+
+    margin: 18px 0 20px;
+
+    color: #e5e7e9;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.3px;
+}
+
+.status-dot {
+    width: 7px;
+    height: 7px;
+
+    display: inline-block;
+
+    border-radius: 50%;
+
+    background: var(--green-bright);
+    box-shadow: 0 0 8px rgba(53, 214, 75, 0.65);
+
+    animation: status-pulse 1.8s ease-in-out infinite;
+}
+
+.status-online {
+    color: var(--green-bright);
+}
+
+@keyframes status-pulse {
+    50% {
+        opacity: 0.45;
+        box-shadow: 0 0 3px rgba(53, 214, 75, 0.25);
+    }
+}
+
+
+/* ========================================
+   DOWNLOAD BUTTON
+======================================== */
+
+.launch-row {
+    display: flex;
+
+    width: min(340px, 100%);
+    height: 70px;
+
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+}
+
+.launch {
+    --move-x: 0px;
+    --move-y: 0px;
+    --shine-position: -120%;
+
+    position: relative;
+    isolation: isolate;
+
+    flex: 1;
+    min-width: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+
+    padding: 0 15px;
+
+    overflow: hidden;
+
+    border: 0;
+
+    background: var(--green);
+    color: #f7fff7;
+
+    text-decoration: none;
+
+    font-family: "Roboto", sans-serif;
+    font-size: 17px;
+    font-weight: 500;
+    letter-spacing: 0.1px;
+
+    cursor: pointer;
+
+    transform: translate3d(
+        var(--move-x),
+        var(--move-y),
+        0
+    );
+
+    transition:
+        transform 0.22s ease,
+        filter 0.2s ease,
+        box-shadow 0.25s ease;
+}
+
+.launch span,
+.launch i {
+    position: relative;
+    z-index: 1;
+}
+
+.launch i {
+    font-size: 19px;
+    flex: none;
+}
+
+
+/* SHINE */
+
+.launch::before {
+    content: "";
+
+    position: absolute;
+    z-index: 0;
+
+    top: 0;
+    left: var(--shine-position);
+
+    width: 45%;
+    height: 100%;
+
+    background: linear-gradient(
+        110deg,
+        transparent,
+        rgba(255, 255, 255, 0.65),
+        transparent
+    );
+
+    transform: skewX(-20deg);
+
+    animation: launch-shine 4s ease-in-out infinite;
+
+    pointer-events: none;
+}
+
+@keyframes launch-shine {
+    0% {
+        transform: translateX(-180%) skewX(-20deg);
+    }
+
+    45%,
+    100% {
+        transform: translateX(280%) skewX(-20deg);
+    }
+}
+
+.launch:hover {
+    filter: brightness(1.1);
+
+    transform: translate3d(
+        var(--move-x),
+        var(--move-y),
+        0
+    ) scale(1.015);
+
+    box-shadow: 0 5px 20px rgba(138, 218, 131, 0.25);
+}
+
+.launch:hover::before {
+    animation-duration: 1.3s;
+}
+
+.launch:active,
+.launch.is-clicked {
+    transform: translate3d(
+        var(--move-x),
+        var(--move-y),
+        0
+    ) scale(0.97);
+}
+
+
+/* SETTINGS BUTTON */
+
+.settings {
+    width: 49px;
+    flex: none;
+
+    border: 0;
+    border-left: 1px solid rgba(255, 255, 255, 0.2);
+
+    background: #8fbd93;
+    color: #fff;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    transition:
+        background 0.2s ease,
+        filter 0.2s ease;
+}
+
+.settings:hover,
+.settings.active {
+    background: #719d76;
+}
+
+.settings i {
+    transition: transform 0.35s ease;
+}
+
+.settings.active i {
+    transform: rotate(60deg);
+}
+
+
+/* ========================================
+   SOCIAL LINKS
+======================================== */
+
+.social-section {
+    width: min(340px, 100%);
+
+    margin-top: 24px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.social-title {
+    color: #aeb3b8;
+
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.35px;
+}
+
+.social-links {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #fff;
+
+    font-size: 17px;
+    text-decoration: none;
+
+    opacity: 0.82;
+
+    transition:
+        opacity 0.2s ease,
+        transform 0.2s ease;
+}
+
+.social-links a:hover {
+    opacity: 1;
+    transform: translateY(-3px);
+}
+
+.social-links a:focus-visible {
+    outline: 2px solid var(--green);
+    outline-offset: 4px;
+}
+
+
+/* ========================================
+   SETTINGS PANEL
+======================================== */
+
+.panel {
+    display: none;
+
+    width: min(340px, 100%);
+
+    margin-top: 14px;
+    padding: 16px;
+
+    background: var(--panel);
+    border: 1px solid rgba(255, 255, 255, 0.17);
+
+    color: #d7dcdf;
+
+    font-size: 12px;
+
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+
+    animation: panel-enter 0.2s ease both;
+}
+
+.panel.show {
+    display: block;
+}
+
+@keyframes panel-enter {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.panel strong {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #fff;
+
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.setting-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+
+    padding: 12px 0;
+
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+
+    color: #fff;
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+}
+
+.setting-link:last-child {
+    border-bottom: 0;
+}
+
+.setting-link span {
+    color: #92999e;
+
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+}
+
+.setting-link:hover {
+    color: #b7dfba;
+}
+
+.setting-link.unavailable {
+    cursor: default;
+}
+
+
+/* ========================================
+   HERO CAPTION
+======================================== */
+
+.hero-caption {
+    position: absolute;
+
+    right: 4.2%;
+    bottom: 27px;
+
+    display: flex;
+    align-items: center;
+    gap: 13px;
+
+    color: rgba(255, 255, 255, 0.72);
+
+    font-size: 8px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+
+    z-index: 1;
+}
+
+.caption-line {
+    width: 34px;
+    height: 1px;
+
+    background: var(--green);
+}
+
+
+/* ========================================
+   FOOTER
+======================================== */
+
+.site-footer {
+    min-height: 44px;
+    padding: 0 4.2%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    background: #17191c;
+    border-top: 1px solid #34383c;
+
+    color: #858d93;
+
+    font-size: 8px;
+    font-weight: 600;
+    letter-spacing: 0.8px;
+}
+
+
+/* ========================================
+   FOCUS STATES
+======================================== */
+
+.discord-login:focus-visible,
+.discord-logout:focus-visible,
+.settings:focus-visible,
+.launch:focus-visible,
+.main-nav a:focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 4px;
+}
+
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 850px) {
+    .topbar {
+        gap: 17px;
+        padding: 0 12px;
+    }
+
+    .main-nav {
+        gap: 16px;
+    }
+
+    .main-nav a {
+        font-size: 9px;
+    }
+
+    .discord-login {
+        padding: 9px 11px;
+        font-size: 9px;
+    }
+}
+
+
+@media (max-width: 700px) {
+    .topbar {
+        height: 52px;
+        gap: 12px;
+    }
+
+    .brand {
+        width: 27px;
+    }
+
+    .brand img {
+        width: 26px;
+        height: 26px;
+    }
+
+    .main-nav {
+        gap: 13px;
+    }
+
+    .main-nav a {
+        font-size: 8px;
+    }
+
+    .account {
+        gap: 6px;
+    }
+
+    .discord-login {
+        gap: 6px;
+        padding: 8px 9px;
+        font-size: 8px;
+    }
+
+    .discord-login i {
+        font-size: 13px;
+    }
+
+    .account-name {
+        max-width: 75px;
+    }
+
+    .discord-logout {
+        padding: 6px 7px;
+        font-size: 8px;
+    }
+
+    .hero {
+        min-height: calc(100vh - 96px);
+        align-items: flex-end;
+    }
+
+    .background-slide {
+        background-position: 56% center;
+    }
+
+    .hero::before {
+        background: linear-gradient(
+            0deg,
+            rgba(5, 9, 12, 0.96),
+            rgba(5, 9, 12, 0.68) 50%,
+            rgba(5, 9, 12, 0.04)
+        );
+    }
+
+    .hero::after {
+        background: linear-gradient(
+            0deg,
+            rgba(0, 0, 0, 0.28),
+            transparent 45%
+        );
+    }
+
+    .content {
+        width: 90%;
+        max-width: 460px;
+
+        margin: 0 auto;
+        padding: 35px 0 70px;
+    }
+
+    .content h1 {
+        font-size: clamp(32px, 8vw, 43px);
+    }
+
+    .description {
+        font-size: 12px;
+        max-width: 430px;
+    }
+
+    .launch-row {
+        height: 61px;
+    }
+
+    .launch {
+        font-size: 15px;
+    }
+
+    .hero-caption {
+        right: 5%;
+        bottom: 20px;
+
+        font-size: 7px;
+        gap: 9px;
+    }
+
+    .site-footer {
+        padding: 12px 4%;
+        flex-wrap: wrap;
+        justify-content: center;
+        text-align: center;
+        font-size: 7px;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .topbar {
+        padding: 0 8px;
+        gap: 8px;
+    }
+
+    .brand {
+        width: 23px;
+    }
+
+    .brand img {
+        width: 23px;
+        height: 23px;
+    }
+
+    .main-nav {
+        gap: 10px;
+    }
+
+    .main-nav a {
+        font-size: 7px;
+        letter-spacing: 0;
+    }
+
+    .discord-login {
+        padding: 8px;
+        font-size: 0;
+    }
+
+    .discord-login i {
+        font-size: 16px;
+    }
+
+    .discord-login span {
+        display: none;
+    }
+
+    .account-avatar {
+        width: 25px;
+        height: 25px;
+    }
+
+    .account-name {
+        display: none;
+    }
+
+    .discord-logout {
+        padding: 6px;
+        font-size: 8px;
+    }
+
+    .content {
+        padding-bottom: 65px;
+    }
+
+    .description {
+        font-size: 11px;
+        line-height: 1.55;
+    }
+
+    .launch {
+        font-size: 13px;
+    }
+
+    .settings {
+        width: 45px;
+    }
+
+    .social-section {
+        margin-top: 20px;
+    }
+}
+
+
+@media (max-width: 360px) {
+    .main-nav {
+        gap: 7px;
+    }
+
+    .main-nav a {
+        font-size: 6.5px;
+    }
+
+    .brand {
+        display: none;
+    }
+
+    .content h1 {
+        font-size: 30px;
+    }
+
+    .launch {
+        font-size: 12px;
+    }
+}
+
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}

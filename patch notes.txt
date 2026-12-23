@@ -1,0 +1,95 @@
+ETERNAL LAUNCHER — UPDATE 1.0.0
+A NEW ERA BEGINS.
+Welcome to ETERNAL.
+
+A new experience is taking shape. ETERNAL Launcher is a community-driven Fortnite experience launcher, built around customization, nostalgia, and bringing different eras of Fortnite together in one place.
+
+This update marks the beginning of a new chapter for the project. We've been working behind the scenes to improve the launcher, refresh its identity, modernize its interface, and make the overall experience better.
+
+Here's what's been worked on!
+
+---
+
+WHAT'S NEW?
+THE ETERNAL IDENTITY
+Introducing the ETERNAL Launcher branding.
+New launcher identity and visual direction.
+Updated community and support invitations.
+Removed the old Donate section and its navigation entry.
+Started transitioning away from the previous Syndicate branding.
+
+DISCORD INTEGRATION
+Improved Discord Rich Presence integration.
+Added connection-state handling.
+Added feedback for connecting, connected, reconnecting, disconnected, and error states.
+Improved activity synchronization.
+Added presence cleanup when the launcher closes.
+Tested Discord IPC communication and activity updates.
+
+CUSTOMIZATION & SETTINGS
+Multiple interface modes: Classic, Modern, Compact, Gaming, and Custom.
+Language selection, including Portuguese (Brazil) and English.
+Interface transparency controls.
+Preference persistence.
+Improved settings organization.
+
+LAUNCHER EXPERIENCE
+Improvements to navigation and launcher structure.
+Updated community links throughout relevant launcher content.
+Improved support and Discord access.
+Additional localization work.
+Initial visual refresh across launcher components.
+
+---
+
+UNDER THE HOOD
+We've also made improvements behind the scenes:
+
+Updated community invitation references in relevant distributed content.
+Updated the backend unban message.
+Improved Discord connection handling.
+Reviewed localization resources.
+Preserved existing integrity checks and file hashes.
+Performed clean build and publish validation.
+Ran 53 launcher verification checks.
+Captured 20 screenshots for visual validation.
+Successfully tested Discord IPC handshake, activity sending, and presence clearing.
+
+---
+
+KNOWN ISSUES & WORK IN PROGRESS
+Not everything is finished yet!
+
+Some interface sections still display English text when Portuguese is selected.
+Some screens still contain elements from the previous Syndicate design.
+Interface modes need more substantial visual and functional differences.
+Additional animations and transitions are planned.
+The complete ETERNAL rebranding is still in progress.
+Discord Developer Application migration is pending.
+A final distribution ZIP package has not yet been generated.
+Full game startup has not been validated.
+
+---
+
+WHAT'S NEXT?
+We're preparing a much bigger transformation.
+
+Our upcoming work focuses on:
+
+A complete redesign of every launcher page.
+A consistent ETERNAL visual identity.
+Fully functional interface modes.
+Complete Portuguese and English localization.
+Beautiful, smooth animations and transitions.
+Updated Discord Developer Application integration.
+Improved customization options.
+A clean, ready-to-distribute ZIP package.
+
+---
+
+SEE YOU IN ETERNAL.
+This is only the beginning.
+
+Thank you to everyone following the project and supporting its development.
+
+ETERNAL — Relive the experience.
