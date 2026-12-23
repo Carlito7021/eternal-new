@@ -127,15 +127,12 @@ function loginPage() {
       inset: 0;
       background:
         linear-gradient(
-          rgba(10, 12, 14, .72),
-          rgba(10, 12, 14, .88)
+          rgba(10, 12, 14, .65),
+          rgba(10, 12, 14, .85)
         ),
-        radial-gradient(
-          circle at 50% 45%,
-          rgba(138, 218, 131, .13),
-          transparent 55%
-        );
+        url("/login-background.jpg") center center / cover no-repeat;
       z-index: -1;
+      transform: scale(1.02);
     }
 
     header {
@@ -381,14 +378,12 @@ async function handleRequest(request, env) {
   // PUBLIC IMAGES
   // ========================================
 
-  // These images are accessible without login.
-  // All other website files remain protected.
-
   if (
     request.method === "GET" &&
     (
       url.pathname === "/logo.png" ||
-      url.pathname === "/favicon.png"
+      url.pathname === "/favicon.png" ||
+      url.pathname === "/login-background.jpg"
     )
   ) {
     return env.ASSETS.fetch(request);
@@ -486,8 +481,6 @@ async function handleRequest(request, env) {
       );
     }
 
-    // EXCHANGE AUTHORIZATION CODE
-
     const tokenResponse = await fetch(
       "https://discord.com/api/oauth2/token",
       {
@@ -513,8 +506,6 @@ async function handleRequest(request, env) {
     }
 
     const tokenData = await tokenResponse.json();
-
-    // GET DISCORD USER
 
     const userResponse = await fetch(
       "https://discord.com/api/v10/users/@me",
@@ -542,8 +533,6 @@ async function handleRequest(request, env) {
         ? String(discordUser.avatar)
         : null
     };
-
-    // CREATE SESSION
 
     const sessionId = randomToken();
 
