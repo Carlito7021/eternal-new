@@ -1,4 +1,4 @@
-
+```javascript
 const SESSION_COOKIE = "eternal_session";
 const STATE_COOKIE = "eternal_oauth_state";
 const SESSION_TTL = 60 * 60 * 24 * 30;
@@ -105,6 +105,8 @@ function loginPage() {
 
   <title>Login Required | Project Eternal</title>
 
+  <link rel="icon" type="image/png" href="/favicon.png">
+
   <style>
     * {
       margin: 0;
@@ -153,11 +155,10 @@ function loginPage() {
     }
 
     .logo {
-      color: #8ada83;
-      font-size: 43px;
-      font-weight: 900;
-      font-style: italic;
-      line-height: 1;
+      width: 43px;
+      height: 43px;
+      object-fit: contain;
+      display: block;
     }
 
     .brand-text {
@@ -200,12 +201,11 @@ function loginPage() {
     }
 
     .eternal-mark {
-      color: #8ada83;
-      font-size: 75px;
-      font-weight: 900;
-      font-style: italic;
-      margin-bottom: 17px;
-      line-height: 1;
+      display: block;
+      width: 75px;
+      height: 75px;
+      object-fit: contain;
+      margin: 0 auto 17px;
     }
 
     h1 {
@@ -301,19 +301,29 @@ function loginPage() {
 
   <header>
     <div class="brand">
-      <div class="logo">E</div>
+
+      <img
+        src="/logo.png"
+        alt="Project Eternal"
+        class="logo"
+      >
 
       <div class="brand-text">
         <span>PROJECT</span>
         <span>ETERNAL</span>
       </div>
+
     </div>
   </header>
 
   <main>
     <section class="login-card">
 
-      <div class="eternal-mark">E</div>
+      <img
+        src="/logo.png"
+        alt="Project Eternal"
+        class="eternal-mark"
+      >
 
       <h1>Welcome to Project Eternal</h1>
 
@@ -367,6 +377,23 @@ async function handleRequest(request, env) {
   const url = new URL(request.url);
 
   const redirectUri = `${url.origin}${REDIRECT_PATH}`;
+
+  // ========================================
+  // PUBLIC IMAGES
+  // ========================================
+
+  // These images are accessible without login.
+  // All other website files remain protected.
+
+  if (
+    request.method === "GET" &&
+    (
+      url.pathname === "/logo.png" ||
+      url.pathname === "/favicon.png"
+    )
+  ) {
+    return env.ASSETS.fetch(request);
+  }
 
   // ========================================
   // CHECK SESSION
@@ -619,3 +646,4 @@ export default {
     }
   }
 };
+```
