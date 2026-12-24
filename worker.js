@@ -591,25 +591,6 @@ async function handleRequest(request, env) {
   }
 
   // ========================================
-  // MANDATORY DISCORD LOGIN
-  // ========================================
-
-  if (!user) {
-    const response = loginPage();
-
-    const sessionId = getCookie(request, SESSION_COOKIE);
-
-    if (sessionId) {
-      response.headers.append(
-        "Set-Cookie",
-        clearCookie(SESSION_COOKIE)
-      );
-    }
-
-    return response;
-  }
-
-  // ========================================
   // AUTHENTICATED WEBSITE
   // ========================================
 
