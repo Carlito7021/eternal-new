@@ -10,193 +10,121 @@
 
     <title>Eternal</title>
 
-    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="icon" type="image/png" href="favicon.png">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
-    <link rel="stylesheet" href="/style.css">
-    <script src="/script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
 
     <header class="topbar">
-
         <a href="/" class="brand" aria-label="Project Eternal">
-            <img src="/logo.png" alt="Project Eternal" class="logo">
+            <img src="logo.png" alt="Project Eternal" class="logo">
         </a>
 
         <nav class="main-nav" aria-label="Main navigation">
-            <a href="https://www.youtube.com/watch?v=eaNePkkJ__k" target="_blank" rel="noopener noreferrer">
-                TUTORIAL
-            </a>
-
-            <a href="https://fortforge.co.uk/builds" target="_blank" rel="noopener noreferrer">
-                FORTNITE VERSIONS
-            </a>
-
-            <a href="https://forms.gle/r1JfRWndc9gAMpWDA" target="_blank" rel="noopener noreferrer">
-                JOIN TEAM
-            </a>
-
-            <a href="https://www.patreon.com/cw/EternalRe" target="_blank" rel="noopener noreferrer">
-                SUPPORT US
-            </a>
-
-            <a href="https://eternal.tailb4f984.ts.net/download" target="_blank" rel="noopener noreferrer">
-                ETERNAL FAQS
-            </a>
+            <a href="https://eternal.tailb4f984.ts.net/download" class="nav-active" target="_blank">ETERNAL FAQS</a>
+            <a href="https://www.youtube.com/watch?v=eaNePkkJ__k" target="_blank" rel="noopener noreferrer">TUTORIAL</a>
+            <a href="https://fortforge.co.uk/builds" target="_blank" rel="noopener noreferrer">FORTNITE VERSIONS</a>
+            <a href="https://forms.gle/r1JfRWndc9gAMpWDA" target="_blank" rel="noopener noreferrer">JOIN TEAM</a>
+            <a href="https://www.patreon.com/cw/EternalRe" target="_blank" rel="noopener noreferrer">SUPPORT US</a>
         </nav>
-
 
         <div class="account" id="account" aria-live="polite">
             <a href="/auth/discord" class="discord-login">
                 <i class="fa-brands fa-discord" aria-hidden="true"></i>
-                LOGIN WITH DISCORD
+                <span>LOGIN WITH DISCORD</span>
             </a>
         </div>
 
         <div class="nav-right">
             <a href="https://github.com/Carlito7021/eternal-new/releases/download/v1.0.0/ETERNAL.Setup.exe" target="_blank" class="nav-download" rel="noopener noreferrer">
-                DOWNLOAD
+                <i class="fa-solid fa-download" aria-hidden="true"></i><span>DOWNLOAD</span>
             </a>
         </div>
-
     </header>
 
-    <main class="hero">
+    <main id="home">
+        <section class="hero">
+            <div class="hero-content">
+                <p class="eyebrow">THE FORTNITE OG EXPERIENCE</p>
+                <h1>ETERNAL</h1>
+                <div class="hero-rule"></div>
+                <p class="hero-kicker">FORTNITE</p>
+                <h2>BATTLE ROYALE</h2>
+                <p class="hero-description">
+                    Return to the classic Fortnite experience. Explore familiar seasons,
+                    relive the nostalgia, and play with your community.
+                </p>
 
-        <section class="content">
-
-            <h1>ETERNAL</h1>
-
-            <p class="description">
-                Eternal includes Battle Royale, the completely free 100-player PvP mode.
-                One massive map. A Battle Bus. The last player standing wins. It also
-                features Limited-Time Modes (LTMs), including Infinity Gauntlet,
-                Solid Gold, and many more.
-            </p>
-
-            <p class="description">
-                Our Launcher also gives you access to the Save the World co-op PvE
-                campaign during Early Access.
-                <br>
-                The Storm came without warning, and 98% of the world's population
-                vanished. Now it's up to you and up to three other players to save
-                the world.
-            </p>
-
-            <div class="status">
-                <span class="status-dot" aria-hidden="true"></span>
-                SERVERS:
-                <span class="status-online">ON-LINE</span>
-            </div>
-
-            <div class="launch-row">
-
-                <a
-                    href="https://github.com/Carlito7021/eternal-new/releases/download/v1.0.0/ETERNAL.Setup.exe"
-                    class="launch"
-                    id="launch"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    <span>Install Version 2.2.0</span>
-                    <i class="fa-brands fa-windows" aria-hidden="true"></i>
-                </a>
-
-                <button
-                    class="settings"
-                    id="settings"
-                    type="button"
-                    aria-label="Open settings"
-                    aria-expanded="false"
-                    aria-controls="panel"
-                >
-                    <i class="fa-solid fa-gear" aria-hidden="true"></i>
-                </button>
-
-            </div>
-
-            <div class="social-section">
-
-                <span class="social-title">VISIT US ON:</span>
-
-                <div class="social-links">
-
-                    <a href="https://x.com/ProjetcEternal"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       aria-label="X (Twitter)"
-                       title="X (Twitter)">
-                        <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+                <div class="launch-row">
+                    <a href="https://github.com/Carlito7021/eternal-new/releases/download/v1.0.0/ETERNAL.Setup.exe" class="launch" id="launch" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-windows" aria-hidden="true"></i>
+                        <span>INSTALL ETERNAL</span>
                     </a>
+                    <button class="settings" id="settings" type="button" aria-label="Open other versions"
+                        aria-expanded="false" aria-controls="panel">
+                        <i class="fa-solid fa-gear" aria-hidden="true"></i>
+                    </button>
+                </div>
 
-                    <a href="https://discord.gg/pfVHV79qBG"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       aria-label="Discord"
-                       title="Discord">
-                        <i class="fa-brands fa-discord" aria-hidden="true"></i>
-                    </a>
+                <div class="panel" id="panel" aria-hidden="true">
+                    <strong>OTHER VERSIONS</strong>
+                    <a href="#" class="setting-link unavailable" aria-disabled="true">LINUX<span>SOON</span></a>
+                    <a href="#" class="setting-link unavailable" aria-disabled="true">NINTENDO SWITCH<span>SOON</span></a>
+                    <a href="#" class="setting-link unavailable" aria-disabled="true">ANDROID<span>SOON</span></a>
+                    <a href="#" class="setting-link unavailable" aria-disabled="true">IOS<span>SOON</span></a>
+                </div>
 
-                    <a href="https://www.youtube.com/@projecteternal24"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       aria-label="YouTube"
-                       title="YouTube">
-                        <i class="fa-brands fa-youtube" aria-hidden="true"></i>
-                    </a>
-
-                    <a href="https://www.patreon.com/cw/EternalRe"
-                       target="_blank"
-                       rel="noopener noreferrer"
-                       aria-label="Patreon"
-                       title="Patreon">
-                        <i class="fa-brands fa-patreon" aria-hidden="true"></i>
-                    </a>
-
+                <div class="hero-social">
+                    <span>VISIT US ON:</span>
+                    <div class="social-links">
+                        <a href="https://x.com/ProjetcEternal" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="https://discord.gg/pfVHV79qBG" target="_blank" rel="noopener noreferrer" aria-label="Discord"><i class="fa-brands fa-discord"></i></a>
+                        <a href="https://www.youtube.com/@projecteternal24" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="https://www.patreon.com/cw/EternalRe" target="_blank" rel="noopener noreferrer" aria-label="Patreon"><i class="fa-brands fa-patreon"></i></a>
+                    </div>
                 </div>
             </div>
-
-            <div class="panel" id="panel" aria-hidden="true">
-
-                <strong>OTHER VERSIONS</strong>
-
-                <a href="#" class="setting-link unavailable" aria-disabled="true">
-                    Linux Version <span>NOT AVAILABLE</span>
-                </a>
-
-                <a href="#" class="setting-link unavailable" aria-disabled="true">
-                    Nintendo Switch 1 <span>NOT AVAILABLE</span>
-                </a>
-
-                <a href="#" class="setting-link unavailable" aria-disabled="true">
-                    More platforms <span>SOON</span>
-                </a>
-
-                <a href="#" class="setting-link unavailable" aria-disabled="true">
-                    More versions <span>SOON</span>
-                </a>
-
-            </div>
-
+            <div class="hero-bottom-label"><span></span>© PROJECT ETERNAL-2026<span></span></div>
         </section>
 
-        <div class="hero-caption">
-            <span>THE FORTNITE OG EXPERIENCE</span>
-            <span class="caption-line"></span>
-            <span>ETERNAL</span>
-        </div>
-
+        <section class="games-section" id="game">
+            <div class="section-heading">
+                <h2>TRAILER REVIEW</h2>
+                <span>DISCOVER THE EXPERIENCE</span>
+            </div>
+            <div class="game-feature">
+                <div class="video-frame">
+                    <video class="game-video" controls playsinline preload="metadata" poster="eternal trailer thumb.png">
+                        <source src="ETERNAL Launcher 2.0 - Official Release.mp4" type="video/mp4">
+                        Your browser does not support HTML5 video.
+                    </video>
+                    <div class="video-placeholder">
+                        <i class="fa-solid fa-circle-play"></i>
+                        <span>GAMEPLAY VIDEO</span>
+                        <small>Add your MP4 file as <b>gameplay.mp4</b></small>
+                    </div>
+                </div>
+                <aside class="game-info">
+                    <p class="eyebrow">PROJECT ETERNAL</p>
+                    <h3>THE CLASSIC<br>EXPERIENCE.</h3>
+                    <p>Jump back into the Fortnite experience you remember. More information and gameplay footage coming soon.</p>
+                    <a href="https://discord.gg/pfVHV79qBG" target="_blank" rel="noopener noreferrer">JOIN OUR COMMUNITY <i class="fa-solid fa-arrow-right"></i></a>
+                </aside>
+            </div>
+        </section>
     </main>
 
     <footer class="site-footer">
-        <span>© 2026 PROJECT ETERNAL.</span>
-        <span>WEBSITE BY SYMPHONY — LAUNCHER BY THEUS.</span>
+        <span>© 2026-PROJECT ETERNAL.</span>
+        <span>© WEBSITE BY SYMPHONY — LAUNCHER BY THEUS.</span>
     </footer>
 
 </body>
